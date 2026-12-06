@@ -1,0 +1,10 @@
+version: 1
+
+tasks:
+  - name: task-a
+    command: ["echo", "Hello"]
+    depends_on: []
+
+  - name: task-b
+    command: ["echo", "World"]
+    depends_on: [task-a]
