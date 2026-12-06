@@ -1,0 +1,34 @@
+minibuild/
+│
+├── cmd/
+│   └── minibuild/
+│       └── main.go
+│
+├── internal/
+│   ├── config/
+│   │   ├── types.go
+│   │   ├── parser.go
+│   │   ├── validate.go
+│   │   └── parser_test.go
+│   │
+│   ├── graph/
+│   │   ├── graph.go
+│   │   ├── topo.go
+│   │   └── graph_test.go
+│   │
+│   └── cli/
+│       ├── root.go
+│       └── plan.go
+│
+├── examples/
+│   ├── basic.yaml
+│   ├── complex.yaml
+│   └── cyclic.yaml
+│
+├── docs/
+│   └── architecture.md
+│
+├── go.mod
+├── go.sum
+├── Makefile
+└── README.md
